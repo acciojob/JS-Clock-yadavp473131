@@ -1,7 +1,7 @@
 //your code here
-  const hourElement = document.getElementById("hour-hand");
-    const minuteElement = document.getElementById("min-hand");
-    const secondElement = document.getElementById("second-hand");
+  const hourElement = document.querySelector(".hour-hand");
+    const minuteElement = document.querySelector(".min-hand");
+    const secondElement = document.querySelector(".second-hand");
     function updateClock() {
         const now = new Date();
 
